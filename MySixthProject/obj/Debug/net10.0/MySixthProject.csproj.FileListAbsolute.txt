@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\bin\Debug\net10.0\MySixthProject.exe
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\bin\Debug\net10.0\MySixthProject.deps.json
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\bin\Debug\net10.0\MySixthProject.runtimeconfig.json
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\bin\Debug\net10.0\MySixthProject.dll
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\bin\Debug\net10.0\MySixthProject.pdb
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\MySixthProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\MySixthProject.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\MySixthProject.AssemblyInfo.cs
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\MySixthProject.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\MySixthProject.dll
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\refint\MySixthProject.dll
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\MySixthProject.pdb
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\MySixthProject.genruntimeconfig.cache
+C:\Users\HP\source\repos\MySixthProject\MySixthProject\obj\Debug\net10.0\ref\MySixthProject.dll
